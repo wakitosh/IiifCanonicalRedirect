@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Composer
+/vendor/
+composer.lock
+
+# Node
+node_modules/
+
+# Logs
+*.log
